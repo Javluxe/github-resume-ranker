@@ -1,0 +1,128 @@
+[
+  {
+    "username": "torvalds",
+    "name": "Linus Torvalds",
+    "bio": "No bio available",
+    "public_repos": 11,
+    "followers": 302960,
+    "following": 0,
+    "final_score": 80.6,
+    "grade": "A - Excellent",
+    "scores": {
+      "repository_quality": 77.0,
+      "activity_recency": 95.0,
+      "technical_skills": 45,
+      "community_engagement": 100.0
+    },
+    "languages": [
+      "C++",
+      "C",
+      "OpenSCAD"
+    ],
+    "total_stars": 245231,
+    "analysis_date": "2026-05-15 18:10:00"
+  },
+  {
+    "username": "soju6",
+    "name": "@soju6",
+    "bio": "No bio",
+    "public_repos": 0,
+    "followers": 0,
+    "following": 0,
+    "final_score": 0,
+    "grade": "No repositories found",
+    "scores": {
+      "repository_quality": 0,
+      "activity_recency": 0,
+      "technical_skills": 0,
+      "community_engagement": 0
+    },
+    "languages": [],
+    "total_stars": 0
+  },
+  {
+    "username": "javluxe",
+    "name": "Javeria Saqlain",
+    "bio": "Cybersecurity enthusiast | Ethical hacking | Enterpreneur",
+    "public_repos": 2,
+    "followers": 0,
+    "following": 0,
+    "final_score": 22.23,
+    "grade": "D - Needs Improvement",
+    "scores": {
+      "repository_quality": 4.04,
+      "activity_recency": 60,
+      "technical_skills": 15,
+      "community_engagement": 0.08
+    },
+    "languages": [
+      "Assembly"
+    ],
+    "total_stars": 1,
+    "analysis_date": "2026-05-19 11:31:11"
+  },
+  {
+    "username": "AbdulSamiAbbasi08",
+    "name": "Abdul Sami",
+    "bio": "Mendix Certified Developer | Aspiring Full-Stack Developer | C++, C#, Python, HTML, CSS, JavaScript | ASP.NET & Passionate About Clean Code & Scalable Apps",
+    "public_repos": 12,
+    "followers": 1,
+    "following": 1,
+    "final_score": 48.27,
+    "grade": "C - Average",
+    "scores": {
+      "repository_quality": 20.04,
+      "activity_recency": 100,
+      "technical_skills": 60,
+      "community_engagement": 1.28
+    },
+    "languages": [
+      "Python",
+      "HTML",
+      "Solidity",
+      "Dart"
+    ],
+    "total_stars": 1,
+    "analysis_date": "2026-05-19 11:33:57"
+  },
+  {
+    "username": "doctor-aj22",
+    "name": "Abdullah Javed",
+    "bio": "No bio available",
+    "public_repos": 6,
+    "followers": 0,
+    "following": 0,
+    "final_score": 6.9,
+    "grade": "D - Needs Improvement",
+    "scores": {
+      "repository_quality": 8.0,
+      "activity_recency": 5.0,
+      "technical_skills": 15,
+      "community_engagement": 0.0
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "total_stars": 0,
+    "analysis_date": "2026-05-19 22:40:28"
+  },
+  {
+    "username": "Ayeshasana4",
+    "name": "@Ayeshasana4",
+    "bio": "No bio available",
+    "public_repos": 1,
+    "followers": 0,
+    "following": 0,
+    "final_score": 1.8,
+    "grade": "D - Needs Improvement",
+    "scores": {
+      "repository_quality": 1.0,
+      "activity_recency": 5.0,
+      "technical_skills": 0,
+      "community_engagement": 0.0
+    },
+    "languages": [],
+    "total_stars": 0,
+    "analysis_date": "2026-05-19 22:41:08"
+  }
+]
